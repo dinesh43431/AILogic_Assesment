@@ -1,0 +1,32 @@
+//Second Code..
+
+def Maximum_Signal():
+    m=-999999999999999999999999
+    if k=="":
+        return "k is not given"
+    for i in range(len(l)-int(k)+1):
+        
+        s=l[i:i+int(k)]
+        m=max(m,sum(s))
+    return m
+n=int(input())
+l=list(map(int,input().split(" ")))
+k=input()
+s=0
+print(Maximum_Signal())
+
+//Third Code..
+
+def Analyser():
+    S=""
+    m=0
+    for i in s:
+        if i not in S:
+            S+=i
+            m=max(m,len(S))
+            
+        elif i in S:
+            S=""
+    return m
+s=input()
+print(Analyser())
